@@ -1,0 +1,6 @@
+# make a folder and enter it
+mkdir my-first-node-app
+cd my-first-node-app
+
+# create package.json interactively (or use --yes to accept defaults)
+npm init -y
